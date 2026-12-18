@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Portfolio Matéo Singlard</title>
+<meta name="claude:search" content="Portfolio d'élève-ingénieur en mécanique, en français. Accroche avec photo, parcours en frise chronologique par année d'études (stages et projets placés à leur date), puis une liste de huit projets résumés en quelques phrases, chacun avec un bouton Voir plus qui descend vers sa fiche : présentation, étapes numérotées avec photos, plans, schémas et résultats de calcul décrits sur le côté, puis conclusion et liens vers les rapports. Ensuite compétences et contact. Bandeau jaune, fiches séparées par des filets comme une fiche technique. Aussi : CV en ligne, book de projets, site de candidature.">
+<meta name="description" content="Élève-ingénieur en mécanique à Polytech Montpellier. Conception, calcul de structures, prototypage et essais. Stage de fin d'études de 6 mois, de mars à août 2027.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="marque" href="#accueil">Élève-ingénieur mécanique</a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#parcours">Parcours</a>
+    <a href="#projets">Projets</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= ACCROCHE ================= -->
+<section class="hero" id="accueil">
+  <div class="accroche">
+    <h1>Matéo Singlard</h1>
+    <p class="lead">En 5<sup>e</sup>&nbsp;année à Polytech Montpellier, spécialité Mécanique et Interactions, je cherche un stage de fin d’études de 6&nbsp;mois, de mars à août&nbsp;2027.</p>
+    <p class="boutons"><a class="btn plein" href="#projets">Voir les projets</a><a class="btn" href="#contact">Me contacter</a></p>
+  </div>
+  <img class="portrait" src="medias/portrait.jpg" alt="Portrait de Matéo Singlard" width="600" height="600">
+</section>
+
+<!-- =====================================================================
+     PARCOURS : une frise par année d'études à Polytech Montpellier.
+     Dans chaque année, les jalons sont dans l'ordre chronologique :
+     class="stage" pour un stage, class="projet-j" pour un projet,
+     class="a-venir" pour ce qui reste à venir.
+     ===================================================================== -->
+<section class="bande acier" id="parcours">
+  <h2>Parcours</h2>
+  <p class="chapo">Ma formation d’ingénieur à Polytech Montpellier, année par année : les projets menés pendant l’année, puis le stage qui la conclut.</p>
+  <ol class="frise">
+
+    <li>
+      <div class="periode"><b>2022 – 2024</b><span>PeIP 1 et 2</span></div>
+      <div class="contenu">
+        <h3>Cycle préparatoire intégré</h3>
+        <p>Deux ans de sciences fondamentales, avec un fort accent sur les mathématiques et la physique, pour intégrer une spécialité du réseau Polytech.</p>
+        <ul class="jalons">
+          <li class="stage">
+            <p class="quand">Juillet – août 2024</p>
+            <div><p class="genre">Stage ouvrier</p><h4>Bosch, Rodez</h4><p>Travail sur une chaîne de production de buses pour moteurs diesel, avec les contrôles qualité des produits.</p></div>
+          </li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="periode"><b>2024 – 2025</b><span>MI3</span></div>
+      <div class="contenu">
+        <h3>3<sup>e</sup>&nbsp;année, spécialité Mécanique et Interactions</h3>
+        <p>Entrée en spécialité : conception, simulation numérique par éléments finis et comportement des matériaux.</p>
+        <ul class="jalons">
+          <li class="stage">
+            <p class="quand">Juin – juillet 2025</p>
+            <div><p class="genre">Stage technicien, service des méthodes</p><h4>Bosch, Rodez</h4><p>Mesures et études statistiques sur des lignes de production de pièces pour moteurs de camion. Trois missions :</p>
+              <ul class="renvois"><li><a href="#mesures">Stabilité des mesures entre deux postes de contrôle</a></li><li><a href="#bosch">Intégration d’un brossage dans une cellule robotisée</a></li><li><a href="#usinage">Animation d’usinage pour former les opérateurs</a></li></ul></div>
+          </li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="periode"><b>2025 – 2026</b><span>MI4</span></div>
+      <div class="contenu">
+        <h3>4<sup>e</sup>&nbsp;année, spécialité Mécanique et Interactions</h3>
+        <p>Calcul de structures par éléments finis sous Cast3M, en TP comme en projet.</p>
+        <ul class="jalons">
+          <li class="projet-j">
+            <p class="quand">Février 2026</p>
+            <div><p class="genre">TP d’optimisation</p><h4><a href="#topologie">Pièce allégée par optimisation topologique</a></h4></div>
+          </li>
+          <li class="projet-j">
+            <p class="quand">Avril 2026</p>
+            <div><p class="genre">Projet de méthode des éléments finis</p><h4><a href="#paddle">Rigidité d’une planche de paddle gonflable</a></h4></div>
+          </li>
+          <li class="stage">
+            <p class="quand">Avril – août 2026</p>
+            <div><p class="genre">Stage assistant ingénieur</p><h4>SIMLab, NTNU, Trondheim (Norvège)</h4><p>Modélisation et simulation d’impacts balistiques sur un matériau composite, et étude des paramètres de modélisation pour réduire le temps de calcul sous LS-DYNA.</p>
+              <ul class="renvois"><li><a href="#impact">Impact balistique sur plaques composites</a></li></ul></div>
+          </li>
+        </ul>
+      </div>
+    </li>
+
+    <li class="en-cours">
+      <div class="periode"><b>2026 – 2027</b><span>MI5, en cours</span></div>
+      <div class="contenu">
+        <h3>5<sup>e</sup>&nbsp;année, spécialité Mécanique et Interactions</h3>
+        <ul class="jalons">
+          <li class="projet-j">
+            <p class="quand">Novembre 2026</p>
+            <div><p class="genre">Projet de conception</p><h4><a href="#bras">Bras articulé à muscles pneumatiques</a></h4></div>
+          </li>
+          <li class="projet-j">
+            <p class="quand">En cours</p>
+            <div><p class="genre">Projet de fin d’études</p><h4><a href="#pince">Pince de mesure pour grains de raisin</a></h4></div>
+          </li>
+          <li class="a-venir">
+            <p class="quand">Mars – août 2027</p>
+            <div><p class="genre">Stage de fin d’études</p><h4>Je cherche mon stage de 6&nbsp;mois</h4><p>En conception mécanique, bureau d’études ou mécatronique. <a href="#contact">Me contacter</a></p></div>
+          </li>
+        </ul>
+      </div>
+    </li>
+
+  </ol>
+</section>
+
+<!-- =====================================================================
+     LISTE DES PROJETS
+     Un <li> par projet. Le bouton « Voir plus » pointe vers l'id de la
+     fiche plus bas (href="#bosch" → <article id="bosch">).
+     ===================================================================== -->
+<section class="bande" id="projets">
+  <h2>Projets, du besoin à l’essai</h2>
+  <ul class="liste">
+    <li>
+      <div><p class="cadre">Stage de 3<sup>e</sup>&nbsp;année, Bosch Rodez, 2025</p><h3>Intégration d’un brossage dans une cellule robotisée</h3></div>
+      <p>Un brossage ajouté dans une machine d’usinage faisait craindre des dégâts par projections. J’ai préparé son déplacement dans la machine d’ébavurage électrochimique, dans les 26&nbsp;s de temps mort d’un robot Stäubli, et réalisé le banc d’essai qui doit en fixer les paramètres.</p>
+      <a class="btn" href="#bosch" aria-label="Voir plus sur l’intégration du brossage">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Projet de fin d’études, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, en cours</p><h3>Pince de mesure pour grains de raisin</h3></div>
+      <p>Un préhenseur instrumenté qui mesure le diamètre, la rigidité et la déformation d’un grain de raisin sans l’abîmer. Conception SolidWorks avec un binôme en micro-électronique, prototypes successifs imprimés en PLA et PETG. Projet en cours.</p>
+      <a class="btn" href="#pince" aria-label="Voir plus sur la pince de mesure">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">TP de 4<sup>e</sup>&nbsp;année, Polytech Montpellier, février 2026</p><h3>Pièce allégée par optimisation topologique</h3></div>
+      <p>Allègement d’une pièce plane en traction par trois méthodes, de l’approche intuitive à l’optimisation topologique sous Cast3M. Le calcul donne 53&nbsp;% de raideur en plus par rapport à l’approche intuitive, et les essais de traction confirment le classement.</p>
+      <a class="btn" href="#topologie" aria-label="Voir plus sur l’optimisation topologique">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Projet de conception, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, novembre 2026</p><h3>Bras articulé à muscles pneumatiques</h3></div>
+      <p>Dimensionnement de l’articulation d’un avant-bras actionné par muscles pneumatiques, qui doit pivoter de 90° en moins d’une seconde. Calcul dynamique, choix des roulements et des liaisons, puis plan d’ensemble SolidWorks.</p>
+      <a class="btn" href="#bras" aria-label="Voir plus sur le bras à muscles pneumatiques">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Stage assistant ingénieur de 4<sup>e</sup>&nbsp;année, SIMLab, NTNU, Norvège, 2026</p><h3>Impact balistique sur plaques composites</h3></div>
+      <p>Simulation par éléments finis explicites, sous LS-DYNA, de l’impact balistique sur des plaques en Dyneema&nbsp;HB210. Modèles d’endommagement et de perforation confrontés aux essais, étude des paramètres de modélisation pour réduire le temps de calcul, rapport technique en anglais.</p>
+      <a class="btn" href="#impact" aria-label="Voir plus sur l’impact balistique">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Stage de 3<sup>e</sup>&nbsp;année, Bosch Rodez, 2025</p><h3>Stabilité des mesures entre deux postes de contrôle</h3></div>
+      <p>Des pièces validées en sortie de machine partaient au rebut un mois plus tard au contrôle final. J’ai mis en place un suivi croisé des mesures, au micron, sur 7&nbsp;séries de pièces, pour repérer les cotes qui dérivent d’un poste à l’autre.</p>
+      <a class="btn" href="#mesures" aria-label="Voir plus sur la stabilité des mesures">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Projet de méthode des éléments finis, 4<sup>e</sup>&nbsp;année, Polytech Montpellier</p><h3>Rigidité d’une planche de paddle gonflable</h3></div>
+      <p>Une planche gonflable à structure drop-stitch, modélisée de l’analytique aux éléments finis sous Cast3M. La raideur dépend d’abord de la peau, puis de la pression, et au-delà d’environ 1&nbsp;000&nbsp;fils internes elle ne progresse plus.</p>
+      <a class="btn" href="#paddle" aria-label="Voir plus sur la planche de paddle">Voir plus</a>
+    </li>
+    <li>
+      <div><p class="cadre">Stage de 3<sup>e</sup>&nbsp;année, Bosch Rodez, 2025</p><h3>Animation d’usinage pour former les opérateurs</h3></div>
+      <p>Reproduire en 3D les opérations d’une machine de décolletage pour aider les opérateurs à comprendre leur machine. Après comparaison de plusieurs logiciels, j’ai simulé l’usinage complet d’un corps de soupape sous Fusion&nbsp;360.</p>
+      <a class="btn" href="#usinage" aria-label="Voir plus sur l’animation d’usinage">Voir plus</a>
+    </li>
+  </ul>
+</section>
+
+<!-- =====================================================================
+     FICHES PROJETS
+     Chaque <article> suit le même plan : en-tête, présentation, chiffres
+     clés (facultatif), étapes numérotées, conclusion.
+     Son id (bosch, pince...) fait le lien avec contenu.js, où l'on indique
+     les plans, schémas et photos, et l'étape qu'ils illustrent.
+     ===================================================================== -->
+
+<article class="projet" id="bosch">
+  <div class="tete"><p class="cadre">Stage technicien de 3<sup>e</sup>&nbsp;année, Bosch Rodez, juin – juillet 2025</p><h3>Intégration d’un brossage dans une cellule robotisée</h3></div>
+  <div class="presentation">
+    <p>Sur des pièces appelées PCV-Housing, l’ébavurage électrochimique du 6-pans, réalisé dans une machine ECM, n’était pas assez efficace et laissait des défauts visuels. Les responsables l’ont donc remplacé par un brossage, ajouté dans la machine de décolletage Schütte qui réalisait déjà plusieurs opérations d’usinage sur la pièce.</p>
+    <p>Les projections dues au brossage faisaient toutefois craindre d’endommager les pièces, les outils et la machine. Ma mission : déplacer ce brossage dans la machine ECM d’origine, sans allonger son temps de cycle.</p>
+  </div>
+  <dl class="chiffres">
+    <div><dt>26&nbsp;s</dt><dd>de temps mort du robot pour 4&nbsp;pièces, soit 5 à 6&nbsp;s par pièce</dd></div>
+    <div><dt>3&nbsp;paramètres</dt><dd>de brossage à déterminer sur le banc d’essai</dd></div>
+  </dl>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Analyse de l’existant</h5>
+      <p>Étude de la machine ECM et de ses trois robots de manutention, pour trouver où insérer le brossage sans allonger le cycle. Le premier robot, un Stäubli TX60, a un temps mort d’environ 26&nbsp;s par groupe de 4&nbsp;pièces : c’est là que le brossage peut prendre place. Ses limites : son 6<sup>e</sup>&nbsp;axe ne fait pas un tour complet, et il ne peut pas faire tourner la pièce aussi vite que la machine Schütte, à environ 2&nbsp;500&nbsp;tr/min.</p>
+    </li>
+    <li>
+      <h5>Choix du système</h5>
+      <p>Le poignet du robot est monté sur une compliance, qui lui laisse un léger jeu pour saisir les pièces sans les abîmer : tenue par le robot, la pièce ne résisterait pas à l’effort des brosses. Avec le service qui conçoit et modifie les machines du site, nous avons retenu une unité rotative, sur laquelle le robot dépose la pièce, tenue par une pince 3&nbsp;mors. Deux brosses motorisées et mobiles traitent chacune un bord du 6-pans, pour améliorer le cassé d’angle.</p>
+    </li>
+    <li>
+      <h5>Préparation de l’intégration</h5>
+      <p>Étude de l’encombrement disponible dans la machine ECM pour loger l’unité rotative, sa pince et les deux ensembles moteur et brosse. Recensement des moyens nécessaires : pièces d’adaptation à fabriquer, motorisation et commande des brosses, alimentation pneumatique, programmation du robot, montage et installation.</p>
+    </li>
+    <li>
+      <h5>Tests</h5>
+      <p>Réalisation d’un banc d’essai pour déterminer les paramètres du brossage : la vitesse de rotation de la brosse, la pression de la brosse sur la pièce et la vitesse de rotation de la pièce. Mise en plan SolidWorks des pièces du banc à fabriquer.</p>
+    </li>
+    <li>
+      <h5>Qualité</h5>
+      <p>Analyse des résultats d’essai au regard de la qualité, pour s’assurer de respecter les exigences et réduire le taux de rebuts. Mesures de référence du cassé d’angle en salle de métrologie, sur des pièces brossées et non brossées : cette mesure dépend fortement de l’état de surface du 6-pans, ce qui demande de bien définir le critère d’acceptation.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>Le banc d’essai a été entièrement réalisé. À la fin de mon stage, la phase de tests était encore en cours pour déterminer la faisabilité du brossage dans la machine ECM.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="pince">
+  <div class="tete"><p class="cadre">Projet de fin d’études, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, en cours</p><h3>Pince de mesure pour grains de raisin</h3></div>
+  <div class="presentation">
+    <p>Caractériser mécaniquement un grain de raisin demande de le saisir sans l’abîmer et de pouvoir répéter la mesure à l’identique. Ce projet de fin d’études vise un préhenseur instrumenté qui mesure le diamètre, la rigidité et la déformation de chaque grain.</p>
+    <p>J’ai conduit la conception mécanique, en binôme avec un étudiant en micro-électronique et automatique.</p>
+  </div>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Cahier des charges</h5>
+      <p>Trois grandeurs à mesurer : le diamètre, la rigidité et la déformation. Deux exigences : ne pas endommager le grain et obtenir des mesures répétables.</p>
+    </li>
+    <li>
+      <h5>Conception mécanique</h5>
+      <p>Préhenseur modélisé sous SolidWorks, en lien avec mon binôme pour l’intégration des capteurs et de l’actionnement.</p>
+    </li>
+    <li>
+      <h5>Prototypage itératif</h5>
+      <p>Prototypes successifs imprimés en 3D, en PLA et en PETG.</p>
+    </li>
+    <li>
+      <h5>Mise au point expérimentale, en cours</h5>
+      <p>Essais sur des grains pour mettre au point la prise et l’acquisition des mesures.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>Projet en cours. L’objectif : un prototype qui acquiert ces mesures de façon répétable, pour caractériser finement des échantillons biologiques.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="topologie">
+  <div class="tete"><p class="cadre">TP de 4<sup>e</sup>&nbsp;année, Polytech Montpellier, février 2026</p><h3>Pièce allégée par optimisation topologique</h3></div>
+  <div class="presentation">
+    <p>Une pièce plane est soumise à un effort de traction uniaxial, appliqué et repris dans ses perçages. L’objectif : retirer 60 à 70&nbsp;% de sa masse sans toucher aux zones fonctionnelles, en gardant la plus grande raideur possible.</p>
+    <p>J’ai comparé trois façons d’enlever la matière par le calcul, puis vérifié le classement par des essais de traction sur des pièces imprimées en 3D.</p>
+  </div>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Modélisation du problème</h5>
+      <p>Modèle 2D en contraintes planes, à épaisseur constante. La fixation et l’effort sont appliqués dans les perçages, qui restent intacts. Critère de comparaison : la raideur rapportée à la matière, en N/(mm·g).</p>
+    </li>
+    <li>
+      <h5>Trois conceptions comparées par le calcul</h5>
+      <ul>
+        <li><strong>Intuitive :</strong> évidements dessinés sous Gmsh là où la matière semble peu sollicitée, puis calcul sous Cast3M.</li>
+        <li><strong>Énergétique :</strong> Cast3M supprime les mailles dont l’énergie de déformation reste sous un seuil ; plusieurs seuils testés.</li>
+        <li><strong>TopOptim :</strong> méthode SIMP intégrée à Cast3M, avec une fraction volumique de 0,2 et un coefficient de pénalisation de 3.</li>
+      </ul>
+      <div class="barres">
+        <p><b>+53&nbsp;%</b> de raideur rapportée à la matière avec TopOptim, par rapport à l’allègement intuitif (simulation, en N/(mm·g))</p>
+        <div><span>Intuitif</span><i style="width:65.3%"></i><em>34,65</em></div>
+        <div><span>Énergie</span><i style="width:77.1%"></i><em>40,92</em></div>
+        <div><span>TopOptim</span><i class="fort" style="width:100%"></i><em>53,05</em></div>
+      </div>
+    </li>
+    <li>
+      <h5>Fabrication et essais de traction</h5>
+      <p>Géométries exportées en STL et imprimées en 3D. Essais menés en groupe, sur des pièces de chaque méthode.</p>
+      <ul>
+        <li>La meilleure pièce TopOptim du groupe atteint 31,7&nbsp;N/(mm·g) et 56,3&nbsp;N/g, contre 19,9&nbsp;N/(mm·g) au mieux en intuitif. Elle reste un peu plus lourde que l’objectif de masse.</li>
+        <li>Sur une même géométrie, imprimer dans le sens de l’effort donne la meilleure raideur (17,0 contre 12,5&nbsp;N/(mm·g) en perpendiculaire) ; imprimer à plat, la meilleure résistance (26,2 contre 18,1&nbsp;N/g).</li>
+        <li>Une géométrie ouverte tombe à 17,5&nbsp;N/(mm·g), contre 31,7 pour la géométrie fermée.</li>
+      </ul>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>TopOptim donne la pièce la plus raide pour sa masse, et l’approche énergétique fait déjà mieux que l’intuition. Les essais montrent que la direction d’impression a un impact majeur sur la raideur et l’effort maximal : une pièce optimisée doit tenir compte de ses contraintes de fabrication.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="bras">
+  <div class="tete"><p class="cadre">Projet de conception, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, novembre 2026</p><h3>Bras articulé à muscles pneumatiques</h3></div>
+  <div class="presentation">
+    <p>Un avant-bras articulé doit passer de l’horizontale à la verticale en moins d’une seconde. Il est entraîné par deux muscles pneumatiques antagonistes, dont l’effort est transmis à l’articulation par un pignon.</p>
+    <p>À trois, nous avons dimensionné l’articulation pivot et la transmission du couple. J’ai réalisé la CAO et le plan d’ensemble.</p>
+  </div>
+  <dl class="chiffres">
+    <div><dt>90°</dt><dd>en moins d’une seconde, l’exigence à tenir</dd></div>
+    <div><dt>10,8&nbsp;N·m</dt><dd>de couple à transmettre, coefficient de sécurité de 1,5 compris</dd></div>
+  </dl>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Conditions de fonctionnement</h5>
+      <p>La loi de commande étant inconnue, nous avons retenu le profil de vitesse le plus défavorable pour une rotation de 90° en une seconde, puis vérifié la déformation admissible du muscle.</p>
+    </li>
+    <li>
+      <h5>Modèle dynamique</h5>
+      <p>Torseurs cinématique, cinétique et dynamique de l’avant-bras. Le théorème de l’énergie cinétique donne l’effort du muscle ; le principe fondamental de la dynamique, les efforts aux appuis, dont 1&nbsp;215&nbsp;N sur le plus chargé.</p>
+    </li>
+    <li>
+      <h5>Choix des roulements</h5>
+      <p>Un roulement 61801 ne tient pas la charge statique (C<sub>0</sub>&nbsp;= 0,67&nbsp;kN pour 1,2&nbsp;kN). Le 6001 (C<sub>0</sub>&nbsp;= 2,36&nbsp;kN) convient, avec une durée de vie L<sub>10</sub> d’environ 88&nbsp;millions de tours. Le même modèle est retenu sur les deux appuis.</p>
+    </li>
+    <li>
+      <h5>Transmission du couple</h5>
+      <p>Une clavette seule demanderait 25&nbsp;mm de longueur, plus que les 16&nbsp;mm du pignon. Solution retenue : un manchon expansible (17&nbsp;N·m admissibles) entre le pignon et l’arbre, un moyeu expansible (81&nbsp;N·m) entre l’arbre et l’avant-bras. Vis M3 de classe&nbsp;8.8 calculées pour la pièce de liaison.</p>
+    </li>
+    <li>
+      <h5>CAO et mise en plan</h5>
+      <p>Assemblage SolidWorks et plan d’ensemble A3 avec cotation fonctionnelle et nomenclature. L’arbre en Ø12&nbsp;k5 serre les bagues intérieures des roulements ; les bagues extérieures ne sont pas arrêtées, faute d’effort axial.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>L’articulation est dimensionnée et le dossier de définition complet. L’étude montre aussi une limite : le muscle choisi ne permet pas d’atteindre le déplacement visé dans toutes les positions.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="impact">
+  <div class="tete"><p class="cadre">Stage assistant ingénieur de 4<sup>e</sup>&nbsp;année, SIMLab, NTNU, Norvège, 2026</p><h3>Impact balistique sur plaques composites</h3></div>
+  <div class="presentation">
+    <p>Stage assistant ingénieur au SIMLab, laboratoire de mécanique des structures de la NTNU, à Trondheim, en Norvège. Le sujet : prédire par la simulation la réponse de plaques composites en Dyneema&nbsp;HB210 à un impact balistique, jusqu’à leur perforation.</p>
+    <p>Le travail et le rapport se sont faits en anglais.</p>
+  </div>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Modélisation</h5>
+      <p>Modèles éléments finis explicites des plaques et de l’impact, construits sous LS-PrePost et calculés avec LS-DYNA.</p>
+    </li>
+    <li>
+      <h5>Réduction du temps de calcul</h5>
+      <p>Étude des paramètres de modélisation pour diminuer le temps de calcul sous LS-DYNA.</p>
+    </li>
+    <li>
+      <h5>Vérification numérique</h5>
+      <p>Contrôle rigoureux des bilans énergétiques de chaque calcul.</p>
+    </li>
+    <li>
+      <h5>Confrontation aux essais</h5>
+      <p>Lois de comportement comparées aux résultats expérimentaux, puis calibrage des modèles d’endommagement et de perforation.</p>
+    </li>
+    <li>
+      <h5>Rapport technique</h5>
+      <p>Méthode et résultats documentés dans un rapport technique en anglais.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>Les modèles d’endommagement et de perforation sont calibrés et validés par rapport aux essais.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="mesures">
+  <div class="tete"><p class="cadre">Stage technicien de 3<sup>e</sup>&nbsp;année, Bosch Rodez, juin – juillet 2025</p><h3>Stabilité des mesures entre deux postes de contrôle</h3></div>
+  <div class="presentation">
+    <p>Les pièces de l’atelier, usinées sur des machines de décolletage Schütte, sont contrôlées par prélèvement en sortie de machine. Elles partent ensuite en traitement de surface sur un autre site et reviennent un mois à un mois et demi plus tard pour un contrôle de toutes leurs cotes, sur un poste dit «&nbsp;100&nbsp;%&nbsp;».</p>
+    <p>Les lots validés au premier poste donnaient beaucoup de rebuts au second, ce qui renchérit chaque pièce. L’écart venait de différences de mesure entre les deux postes. Ma mission : rendre visible la dérive de chaque cote sensible, poste par poste.</p>
+  </div>
+  <dl class="chiffres">
+    <div><dt>7&nbsp;séries</dt><dd>de pièces suivies, avec 3&nbsp;pièces de référence par série</dd></div>
+    <div><dt>1&nbsp;µm</dt><dd>l’ordre de grandeur de la précision des mesures</dd></div>
+  </dl>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Pièces de référence</h5>
+      <p>Trois pièces prélevées dans chaque série : trois séries de PLV, deux de PCV-Body et deux de PCV-Housing. Réalisation de supports pour ces pièces dédiées au suivi.</p>
+    </li>
+    <li>
+      <h5>Mesures initiales</h5>
+      <p>Dix mesures par cote importante et par pièce : cotes extérieures sur un appareil Hommel à caméra, cotes intérieures sur des appareils à palpeur. Les moyennes fixent la valeur de référence de chaque cote, et les bornes de suivi sont déduites des tolérances du plan.</p>
+    </li>
+    <li>
+      <h5>Suivi quotidien</h5>
+      <p>Trois mesures par cote et par jour, sur le poste en sortie de machine et sur le poste de contrôle 100&nbsp;%, avec un étalonnage systématique des mesures au palpeur. Un tableur Excel trace l’évolution de chaque cote face à sa référence et à ses bornes, pour que les opérateurs voient la tendance et puissent recalibrer un appareil ou faire évoluer une méthode de mesure.</p>
+    </li>
+    <li>
+      <h5>Analyse et action corrective</h5>
+      <ul>
+        <li>Sur les PLV, la profondeur de la cage à ressort est la cote la plus instable : 12&nbsp;µm de dispersion en sortie de machine sur la PLV&nbsp;3, 18&nbsp;µm au poste 100&nbsp;% sur la PLV&nbsp;5.</li>
+        <li>Sur le PCV-Housing, deux cotes sont les plus dispersées ; le PCV-Body ne montre pas de cote problématique.</li>
+        <li>Les cotes instables sont surtout mesurées au palpeur.</li>
+        <li>Pour la cage à ressort, le support de mesure était creux sur un poste et plein sur l’autre, alors que certaines pièces gardent une petite bavure de tournage au centre de leur face d’appui. Les supports ont été modifiés pendant le stage.</li>
+      </ul>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>Le suivi localise les cotes qui dérivent et a déjà conduit à harmoniser les supports de mesure entre les deux postes. Pour conclure sur toutes les cotes, il faut davantage de valeurs au poste 100&nbsp;%, en particulier sur les PLV.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="paddle">
+  <div class="tete"><p class="cadre">Projet de méthode des éléments finis, 4<sup>e</sup>&nbsp;année, Polytech Montpellier, avril 2026</p><h3>Rigidité d’une planche de paddle gonflable</h3></div>
+  <div class="presentation">
+    <p>Une planche de stand-up paddle gonflable tient sa rigidité de sa structure drop-stitch : deux peaux en PVC reliées par des milliers de fils en polyester, gonflées entre 1 et 1,5&nbsp;bar. Sans ces fils, la pression donnerait à l’enveloppe une forme cylindrique.</p>
+    <p>À trois, nous avons modélisé la planche comme une poutre gonflée en flexion quatre points, d’abord analytiquement puis par éléments finis sous Cast3M, pour isoler l’apport des fils et en dimensionner la densité.</p>
+  </div>
+  <dl class="chiffres">
+    <div><dt>159&nbsp;→&nbsp;7&nbsp;mm</dt><dd>de flèche en passant de 100 à 500&nbsp;fils, sous 5&nbsp;bar</dd></div>
+    <div><dt>≈&nbsp;1&nbsp;000&nbsp;fils</dt><dd>au-delà, la raideur ne progresse plus : les fils ajoutent seulement de la masse</dd></div>
+  </dl>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Modèle analytique</h5>
+      <p>Flèche au centre par le second théorème de Castigliano, en sommant l’énergie de flexion et l’énergie de cisaillement. Module d’Young effectif de la peau sous chargement biaxial, E<sub>eff</sub>&nbsp;= E<sub>peau</sub>&nbsp;/&nbsp;(1&nbsp;−&nbsp;ν·N<sub>ratio</sub>), et module de cisaillement effectif tiré de la littérature, proportionnel à la pression.</p>
+    </li>
+    <li>
+      <h5>Influence de la pression et de la peau</h5>
+      <p>Flèche calculée sous Python entre 0,5 et 2&nbsp;bar, pour quatre modules de peau. Passer de 0,5 à 1&nbsp;bar rigidifie nettement la planche ; au-delà de 1,5&nbsp;bar, le gain devient marginal. Doubler le module de la peau, de 400 à 800&nbsp;MPa, divise presque la flèche par deux : le matériau de l’enveloppe compte plus que la pression.</p>
+    </li>
+    <li>
+      <h5>Premier modèle éléments finis : l’enveloppe seule</h5>
+      <p>Élément réduit de planche : deux peaux en coques à quatre nœuds, reliées par quatre barres d’angle. Convergence au maillage au-delà de 10&nbsp;000&nbsp;nœuds. Trois cas de charge montrent qu’une enveloppe seule ne reste pas plane sous pression, et qu’en flexion les barres travaillent en compression, ce que des fils ne peuvent pas faire.</p>
+    </li>
+    <li>
+      <h5>Modèle drop-stitch</h5>
+      <p>Fils modélisés par des éléments filaires de type câble, en effort axial pur, entre deux peaux en coques. Puis section courante de planche : 500&nbsp;fils verticaux, plans de symétrie à la place d’encastrements, pression et flexion quatre points combinées. Maillage retenu vers 11&nbsp;000&nbsp;nœuds après étude de convergence, pour une flèche stabilisée autour de 9&nbsp;mm.</p>
+    </li>
+    <li>
+      <h5>Densité de fils</h5>
+      <p>Étude paramétrique sous 5&nbsp;bar : avec 100&nbsp;fils, la flèche atteint près de 159&nbsp;mm ; avec 500, environ 7&nbsp;mm ; au-delà de 1&nbsp;000, elle se stabilise entre 1 et 3&nbsp;mm. Il existe donc une densité optimale, au-delà de laquelle chaque fil ajoute de la masse et du coût sans gain de raideur.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>La rigidité d’une planche gonflable dépend d’abord du module des peaux, puis de la pression, que les fils drop-stitch transforment en raideur au cisaillement. Le modèle coques et fils reproduit le comportement d’un sandwich composite et permet de dimensionner la densité de fils. J’y ai appris à mettre en œuvre des éléments coques et barres sous Cast3M.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<article class="projet" id="usinage">
+  <div class="tete"><p class="cadre">Stage technicien de 3<sup>e</sup>&nbsp;année, Bosch Rodez, juin – juillet 2025</p><h3>Animation d’usinage pour former les opérateurs</h3></div>
+  <div class="presentation">
+    <p>Les opérateurs connaissaient mal les opérations réalisées par leur machine. Le but : une animation de l’usinage d’un corps de soupape, le PCV-Body, sur une machine de décolletage Schütte, pour la compréhension au poste et la formation des nouveaux arrivants.</p>
+    <p>Si le résultat convenait, la démarche pouvait être étendue à d’autres procédés d’usinage du site.</p>
+  </div>
+  <h4>Étapes du projet</h4>
+  <ol class="etapes">
+    <li>
+      <h5>Étude du procédé</h5>
+      <p>Étude de la gamme d’usinage du PCV-Body et du programme de la machine, écrit dans le langage propre au constructeur. Étude des outils, pour approcher une représentation réaliste.</p>
+    </li>
+    <li>
+      <h5>Recherche de logiciels</h5>
+      <ul>
+        <li><strong>Vericut :</strong> rendu très propre à partir du programme réel. Après échange avec l’éditeur pour une licence d’essai, la machine n’existait pas dans sa bibliothèque : la modéliser coûtait 13&nbsp;500&nbsp;€, licence en plus, trop cher pour former quelques opérateurs.</li>
+        <li><strong>SprutCAM et Siemens NX :</strong> problèmes de fonctionnement, ou vérification de code sans rendu visuel.</li>
+      </ul>
+    </li>
+    <li>
+      <h5>Simulation sous Fusion&nbsp;360</h5>
+      <p>Avec une licence éducative, paramétrage des opérations successives du PCV-Body, outil par outil, jusqu’à une vidéo de l’usinage complet. Limites : peu de liberté sur la forme des outils et le nombre de passes, et quelques opérations impossibles à reproduire.</p>
+    </li>
+  </ol>
+  <div class="conclusion">
+    <h4>Conclusion</h4>
+    <p>La vidéo de 2&nbsp;min&nbsp;14&nbsp;s montre l’enchaînement complet des opérations. Elle donne un support visuel correct pour la formation, sans être fidèle à 100&nbsp;% à la machine réelle. Seul Vericut reproduirait exactement le programme, pour un coût trop élevé au regard de l’usage.</p>
+  </div>
+  <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
+</article>
+
+<!-- ================= COMPÉTENCES ================= -->
+<section class="bande graphite" id="competences">
+  <h2>Compétences techniques</h2>
+  <div class="quatre">
+    <div><h3>Conception</h3><ul><li>SolidWorks : modèles 3D, assemblages, mises en plan</li><li>Cotation fonctionnelle, ajustements, nomenclature</li><li>Roulements, liaisons arbre-moyeu, assemblages vissés</li><li>Outillages et intégration en cellule robotisée</li></ul><p>Vu dans <a href="#bras">le bras</a>, <a href="#pince">la pince</a> et <a href="#bosch">le brossage</a></p></div>
+    <div><h3>Calcul de structures</h3><ul><li>Cast3M et Gmsh</li><li>LS-DYNA et LS-PrePost</li><li>Abaqus</li><li>COMSOL</li></ul><p>Vu dans <a href="#topologie">la topologie</a>, <a href="#paddle">le paddle</a> et <a href="#impact">l’impact</a></p></div>
+    <div><h3>Fabrication et essais</h3><ul><li>Impression 3D polymère : PLA, PETG</li><li>Décolletage, gammes d’usinage, FAO Fusion&nbsp;360</li><li>Métrologie au micron : Hommel, palpeurs, étalonnage</li><li>Essais de traction, mise au point expérimentale</li></ul><p>Vu dans <a href="#pince">la pince</a>, <a href="#mesures">les mesures</a> et <a href="#usinage">l’usinage</a></p></div>
+    <div><h3>Calcul scientifique</h3><ul><li>Python</li><li>MATLAB et Simulink</li><li>Julia</li><li>Excel : suivi de mesures</li></ul><p>Pour le calcul et l’automatisation</p></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT (coordonnées dans contenu.js) ================= -->
+<section class="bande jaune-plein" id="contact">
+  <div class="deux">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">Je vise un stage, puis un premier poste d’ingénieur, en conception mécanique, bureau d’études ou mécatronique.</p>
+      <p>Le développement d’outillages, le prototypage et les essais de validation, en atelier ou en milieu industriel, m’intéressent tout autant.</p>
+    </div>
+    <dl id="coordonnees"></dl>
+  </div>
+</section>
+
+</main>
+
+<script src="contenu.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
