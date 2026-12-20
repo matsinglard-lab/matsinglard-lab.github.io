@@ -5,7 +5,15 @@
    2. Remplir les lignes ci-dessous, en gardant les guillemets et virgules.
    3. Enregistrer, puis recharger index.html dans le navigateur (F5).
 
+   Domaines : la liste « domaines » ci-dessous fixe les filtres affichés
+   au-dessus des projets, dans cet ordre. Chaque projet indique ensuite
+   ses domaines, écrits exactement de la même façon.
+
    Pour chaque projet :
+     statut   : facultatif, par exemple "En cours" : étiquette jaune
+                devant les domaines
+     domaines : un ou deux domaines, affichés en étiquettes sur la liste
+                et sur la fiche
      visuels : plans, schémas, rendus CAO, photos. Pour chacun :
        fichier       chemin de l'image
        etape         numéro de l'étape qu'il illustre, tel qu'affiché
@@ -21,8 +29,8 @@
        visuels: [
          { fichier: "medias/pince-cao.png", etape: 2, titre: "Assemblage SolidWorks",
            description: "Vue éclatée du préhenseur : mors, capteur d'effort, actionneur." },
-         { fichier: "medias/pince-prototype.jpg", etape: 3, titre: "Prototype en PETG",
-           description: "Troisième version, imprimée en PETG." },
+         { fichier: "medias/pince-prototype.jpg", etape: 3, titre: "Prototype imprimé en 3D",
+           description: "Troisième version du préhenseur." },
        ],
        liens: [
          { texte: "Rapport de PFE (PDF)", url: "medias/rapport-pfe.pdf" },
@@ -42,9 +50,12 @@ const CONTENU = {
     cv: "medias/CV_Singlard_Mateo.pdf",
   },
 
+  domaines: ["Conception", "Calcul et simulation", "Méthodes et qualité"],
+
   projets: {
 
     bosch: {
+      domaines: ["Conception", "Méthodes et qualité"],
       visuels: [
         {
           fichier: "medias/bosch-pcv-housing.jpg",
@@ -73,9 +84,22 @@ const CONTENU = {
       liens: [],
     },
 
-    pince: { visuels: [], liens: [] },
+    pince: {
+      statut: "En cours",
+      domaines: ["Conception"],
+      visuels: [
+        {
+          fichier: "medias/pince-prototype-cao.jpg",
+          etape: 2,
+          titre: "Premier prototype sous SolidWorks",
+          description: "Vue de côté et vue en perspective. Le grain, représenté par une sphère, est posé sur le corps de la pince ; le bras supérieur, porté par des biellettes articulées, vient le prendre par le dessus. Ce prototype doit encore être testé, puis modifié pour accueillir les composants électroniques.",
+        },
+      ],
+      liens: [],
+    },
 
     topologie: {
+      domaines: ["Calcul et simulation"],
       visuels: [
         {
           fichier: "medias/topologie-geometrie.png",
@@ -96,6 +120,7 @@ const CONTENU = {
     },
 
     bras: {
+      domaines: ["Conception"],
       visuels: [
         {
           fichier: "medias/bras-schema-pivot.png",
@@ -117,9 +142,10 @@ const CONTENU = {
       ],
     },
 
-    impact: { visuels: [], liens: [] },
+    impact: { domaines: ["Calcul et simulation"], visuels: [], liens: [] },
 
     mesures: {
+      domaines: ["Méthodes et qualité"],
       visuels: [
         {
           fichier: "medias/mesures-support.jpg",
@@ -138,6 +164,7 @@ const CONTENU = {
     },
 
     paddle: {
+      domaines: ["Calcul et simulation"],
       visuels: [
         {
           fichier: "medias/paddle-flexion-4-points.png",
@@ -170,6 +197,7 @@ const CONTENU = {
     },
 
     usinage: {
+      domaines: ["Méthodes et qualité"],
       visuels: [
         {
           fichier: "medias/usinage-fusion.jpg",
