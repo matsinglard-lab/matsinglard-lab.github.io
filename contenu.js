@@ -6,8 +6,9 @@
    3. Enregistrer, puis recharger index.html dans le navigateur (F5).
 
    Domaines : la liste « domaines » ci-dessous fixe les filtres affichés
-   au-dessus des projets, dans cet ordre. Chaque projet indique ensuite
-   ses domaines, écrits exactement de la même façon.
+   au-dessus des projets, dans cet ordre (« Stage » regroupe les projets
+   menés en stage). Chaque projet indique ensuite ses domaines, écrits
+   exactement de la même façon.
 
    Pour chaque projet :
      statut   : facultatif, par exemple "En cours" : étiquette jaune
@@ -50,12 +51,12 @@ const CONTENU = {
     cv: "medias/CV_Singlard_Mateo.pdf",
   },
 
-  domaines: ["Conception", "Calcul et simulation", "Méthodes et qualité"],
+  domaines: ["Conception", "Calcul et simulation", "Méthodes et qualité", "Stage"],
 
   projets: {
 
     bosch: {
-      domaines: ["Conception", "Méthodes et qualité"],
+      domaines: ["Conception", "Méthodes et qualité", "Stage"],
       visuels: [
         {
           fichier: "medias/bosch-pcv-housing.jpg",
@@ -142,10 +143,10 @@ const CONTENU = {
       ],
     },
 
-    impact: { domaines: ["Calcul et simulation"], visuels: [], liens: [] },
+    impact: { domaines: ["Calcul et simulation", "Stage"], visuels: [], liens: [] },
 
     mesures: {
-      domaines: ["Méthodes et qualité"],
+      domaines: ["Méthodes et qualité", "Stage"],
       visuels: [
         {
           fichier: "medias/mesures-support.jpg",
@@ -197,7 +198,7 @@ const CONTENU = {
     },
 
     usinage: {
-      domaines: ["Méthodes et qualité"],
+      domaines: ["Méthodes et qualité", "Stage"],
       visuels: [
         {
           fichier: "medias/usinage-fusion.jpg",

@@ -60,10 +60,11 @@
       return b;
     };
     const barre = el('div', { className: 'filtres' },
+      el('span', { className: 'filtres-titre', textContent: 'Filtrer les projets :' }),
       bouton('', 'Tous', cartes.length),
       ...CONTENU.domaines.map(nom => bouton(nom, nom, cartes.filter(li => dans(li, nom)).length)));
     barre.setAttribute('role', 'group');
-    barre.setAttribute('aria-label', 'Filtrer les projets par domaine');
+    barre.setAttribute('aria-label', 'Filtrer les projets');
     liste.before(barre);
     const demande = new URLSearchParams(location.search).get('domaine');
     choisir(CONTENU.domaines.find(nom => slug(nom) === demande) || '', false);

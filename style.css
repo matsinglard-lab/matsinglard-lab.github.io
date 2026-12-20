@@ -94,7 +94,8 @@ nav { display: flex; gap: 24px }
 .domaines { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px }
 .domaines span { padding: 3px 9px; background: var(--acier); font: 600 13px/1.3 var(--titre); text-transform: uppercase; letter-spacing: .05em }
 .domaines .statut { background: var(--jaune); color: var(--encre) }
-.filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px }
+.filtres { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 24px }
+.filtres-titre { margin-right: 6px; font: 600 17px var(--titre) }
 .filtres button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 6px 16px; border: 2px solid var(--texte); border-radius: 4px; background: none; color: var(--texte); font: 600 17px var(--titre); cursor: pointer }
 .filtres button span { font-weight: 500; opacity: .7 }
 .filtres button:hover { background: var(--jaune); border-color: var(--jaune); color: var(--encre) }
@@ -191,6 +192,7 @@ nav { display: flex; gap: 24px }
 }
 @media (max-width: 560px) {
   .quatre { grid-template-columns: minmax(0, 1fr) }
+  .filtres-titre { flex-basis: 100% }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto }
