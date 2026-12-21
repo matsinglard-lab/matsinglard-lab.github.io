@@ -133,8 +133,9 @@ const CONTENU = {
         {
           fichier: "medias/bras-plan-ensemble.png",
           etape: 5,
-          titre: "Plan d’ensemble SolidWorks",
-          description: "En haut, vue extérieure de l’ensemble. En bas, coupe A-A de l’articulation : arbre Ø12 k5 (repère 2) sur deux roulements 6001 (3) maintenus par circlips (8), moyeu expansible (16), manchon expansible (17) et pignon (18).",
+          pleineLargeur: true,
+          titre: "Plan d’ensemble SolidWorks (A3)",
+          description: "En haut, vue extérieure de l’ensemble, avec le plan de coupe A-A. Au centre, la coupe A-A de l’articulation : arbre Ø12 k5 (repère 2) sur deux roulements (3) maintenus par circlips (8), moyeu expansible (16), manchon expansible (17) et pignon (18). En bas à gauche, la nomenclature. Cliquer sur le plan pour l’ouvrir en grand.",
         },
       ],
       liens: [
