@@ -76,6 +76,18 @@ const CONTENU = {
           description: "En haut, la pièce au centre, entre deux ensembles moteur, mandrin et brosse, chacun sur un axe de translation (flèches) pour dégager la pièce pendant sa prise par le robot. En bas, la pièce tenue par les trois doigts de la pince PZN-64, fixée par une pièce d’adaptation sur l’unité rotative.",
         },
         {
+          fichier: "medias/bosch-banc-ensemble.jpg",
+          etape: 4,
+          titre: "Le banc d’essai réalisé",
+          description: "À gauche, le boîtier de commande et la préparation de l’air comprimé. Au centre, le moteur et sa brosse, montés sur un axe de translation. À droite, l’unité rotative surmontée de la pince, qui tient et fait tourner la pièce.",
+        },
+        {
+          fichier: "medias/bosch-banc-piece.jpg",
+          etape: 4,
+          titre: "La pièce face à la brosse",
+          description: "À gauche, vue de face : la pièce est tenue dans les mors de la pince, au-dessus de l’unité rotative, et la brosse vient au contact. À droite, gros plan sur la brosse et la pièce, au niveau du 6-pans à ébavurer.",
+        },
+        {
           fichier: "medias/bosch-interface-pince.png",
           etape: 4,
           titre: "Plaque d’interface pince / unité rotative",
@@ -93,7 +105,13 @@ const CONTENU = {
           fichier: "medias/pince-prototype-cao.jpg",
           etape: 2,
           titre: "Premier prototype sous SolidWorks",
-          description: "Vue de côté et vue en perspective. Le grain, représenté par une sphère, est posé sur le corps de la pince ; le bras supérieur, porté par des biellettes articulées, vient le prendre par le dessus. Ce prototype doit encore être testé, puis modifié pour accueillir les composants électroniques.",
+          description: "Vue de côté et vue en perspective. Le grain, représenté par une sphère, est posé sur le corps de la pince ; le bras supérieur, porté par des biellettes articulées, vient le comprimer par le dessus. Ce prototype doit encore être testé, puis modifié pour accueillir les composants électroniques.",
+        },
+        {
+          fichier: "medias/pince-impression-3d.jpg",
+          etape: 4,
+          titre: "Premières pièces imprimées en 3D",
+          description: "En haut, le bras supérieur et son embout. En dessous, une pièce du mécanisme et les quatre biellettes. Ces pièces servent à vérifier les jeux d’assemblage avant les essais du prototype.",
         },
       ],
       liens: [],
@@ -128,7 +146,7 @@ const CONTENU = {
           etape: 2,
           pleineLargeur: true,
           titre: "Schémas de la note de calcul",
-          description: "À gauche, schéma cinématique de la liaison pivot : l’arbre d’axe O est guidé par deux roulements en E et F, le pignon de rayon Rp est en B, l’avant-bras porte son centre de gravité en G et une charge en A. À droite, l’avant-bras incliné d’un angle θs, avec les efforts des deux muscles (Fp, Fm) et les poids en G et en A.",
+          description: "À gauche, le schéma cinématique détaillant la liaison pivot, avec l’arbre guidé par deux roulements en E et en F, et le pignon placé en B qui entraîne l’avant-bras. À droite, la vue de côté avec le détail des forces exercées sur le système composé de l’articulation et de l’avant-bras.",
         },
         {
           fichier: "medias/bras-plan-ensemble.png",

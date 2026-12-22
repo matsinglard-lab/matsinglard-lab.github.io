@@ -143,7 +143,7 @@
   <ul class="liste">
     <li>
       <div><p class="cadre">Projet de fin d’études, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, en cours</p><h3>Pince de mesure pour grains de raisin</h3></div>
-      <p>Un préhenseur instrumenté qui mesure le diamètre, la rigidité et la déformation d’un grain de raisin sans l’abîmer. Conception SolidWorks avec un binôme en micro-électronique : un premier prototype est à tester, avant d’être modifié pour accueillir l’électronique.</p>
+      <p>Un préhenseur instrumenté qui mesure le diamètre, la rigidité et la déformation d’un grain de raisin sans l’abîmer. Conception SolidWorks : un premier prototype est à tester, avant d’être modifié pour accueillir l’électronique.</p>
       <a class="btn" href="#pince" aria-label="Voir plus sur la pince de mesure">Voir plus</a>
     </li>
     <li>
@@ -196,21 +196,25 @@
   <div class="tete"><p class="cadre">Projet de fin d’études, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, en cours</p><h3>Pince de mesure pour grains de raisin</h3></div>
   <div class="presentation">
     <p>Ce projet de fin d’études vise à concevoir une pince qui mesure les trois grandeurs principales permettant de quantifier la maturation des grains de raisin : la rigidité, la déformation et le diamètre. Cela demande de les saisir sans les abîmer et de pouvoir répéter les mesures.</p>
-    <p>J’ai conduit la conception mécanique, en binôme avec un étudiant en micro-électronique et automatique.</p>
+    <p>Je pilote la partie conception mécanique et travaille en collaboration avec un étudiant en micro-électronique et automatique.</p>
   </div>
   <h4>Étapes du projet</h4>
   <ol class="etapes">
     <li>
       <h5>Cahier des charges</h5>
-      <p>Trois grandeurs à mesurer : le diamètre, la rigidité et la déformation. Deux exigences : ne pas endommager le grain et obtenir des mesures répétables.</p>
+      <p>Trois grandeurs à mesurer : le diamètre, la rigidité et la déformation.<br>Deux exigences : ne pas endommager le grain et obtenir des mesures répétables.</p>
     </li>
     <li>
       <h5>Conception mécanique</h5>
-      <p>Préhenseur modélisé sous SolidWorks, en lien avec mon binôme pour l’intégration des capteurs et de l’actionnement.</p>
+      <p>Préhenseur modélisé sous SolidWorks, en collaboration avec l’étudiant en micro-électronique et automatique pour l’intégration des capteurs et des actionneurs.</p>
     </li>
     <li>
       <h5>Premier prototype, en cours</h5>
       <p>Le premier prototype doit maintenant être testé. Il sera ensuite modifié pour accueillir les composants électroniques.</p>
+    </li>
+    <li>
+      <h5>Impression 3D, en cours</h5>
+      <p>Quelques pièces ont commencé à être imprimées en 3D pour tester les jeux d’assemblage.</p>
     </li>
     <li>
       <h5>Mise au point expérimentale, à venir</h5>
@@ -227,7 +231,7 @@
 <article class="projet" id="bras">
   <div class="tete"><p class="cadre">Projet de conception, 5<sup>e</sup>&nbsp;année, Polytech Montpellier, novembre 2026</p><h3>Bras articulé à muscles pneumatiques</h3></div>
   <div class="presentation">
-    <p>Dans ce projet à trois, nous avons dimensionné l’articulation et la transmission du couple à l’avant-bras, qui doit passer de l’horizontale à la verticale en moins d’une seconde. Cet avant-bras est entraîné par deux muscles pneumatiques, dont l’effort est transmis à l’articulation par un pignon.</p>
+    <p>Dans ce projet à trois, nous avons dimensionné l’articulation et la transmission du couple à l’avant-bras, qui doit passer de l’horizontale à la verticale en moins d’une seconde. Cet avant-bras est entraîné par deux muscles pneumatiques, dont l’effort est transmis à l’articulation par un système pignon-chaîne.</p>
     <p>J’ai ensuite réalisé la CAO et la mise en plan de la solution choisie.</p>
   </div>
   <h4>Étapes du projet</h4>
@@ -238,11 +242,11 @@
     </li>
     <li>
       <h5>Modèle dynamique</h5>
-      <p>Torseurs cinématique, cinétique et dynamique de l’avant-bras. Le théorème de l’énergie cinétique donne l’effort du muscle ; le principe fondamental de la dynamique, les efforts aux appuis, dont 1&nbsp;215&nbsp;N sur le plus chargé.</p>
+      <p>Torseurs cinématique, cinétique et dynamique de l’avant-bras. Le théorème de l’énergie cinétique donne l’effort du muscle ; le principe fondamental de la dynamique, les efforts aux appuis, dont 1&nbsp;215&nbsp;N sur le plus sollicité.</p>
     </li>
     <li>
       <h5>Choix des roulements</h5>
-      <p>Le premier roulement testé ne tient pas la charge statique (C<sub>0</sub>&nbsp;= 0,67&nbsp;kN pour 1,2&nbsp;kN). Le second (C<sub>0</sub>&nbsp;= 2,36&nbsp;kN) convient, avec une durée de vie L<sub>10</sub> d’environ 88&nbsp;millions de tours. Le même modèle est retenu sur les deux appuis pour simplifier la maintenance et la gestion des pièces de rechange : une seule référence de roulement à gérer.</p>
+      <p>L’analyse statique et dynamique nous a amenés à un roulement dont la durée de vie L<sub>10</sub> est d’environ 88&nbsp;millions de tours. Le même modèle est retenu sur les deux appuis pour simplifier la maintenance et la gestion des pièces de rechange : une seule référence de roulement à gérer.</p>
     </li>
     <li>
       <h5>Transmission du couple</h5>
@@ -376,10 +380,6 @@
     <p>Sur des pièces appelées PCV-Housing, l’ébavurage électrochimique du 6-pans, réalisé dans une machine ECM, n’était pas assez efficace et laissait des défauts visuels. Les responsables l’ont donc remplacé par un brossage, ajouté dans la machine d’usinage Schütte qui réalisait déjà plusieurs opérations sur la pièce.</p>
     <p>Les projections dues au brossage faisaient toutefois craindre d’endommager les pièces, les outils et la machine. Ma mission : déplacer ce brossage dans la machine ECM d’origine, sans allonger son temps de cycle.</p>
   </div>
-  <dl class="chiffres">
-    <div><dt>26&nbsp;s</dt><dd>de temps mort du robot pour 4&nbsp;pièces, soit 5 à 6&nbsp;s par pièce</dd></div>
-    <div><dt>3&nbsp;paramètres</dt><dd>de brossage à déterminer sur le banc d’essai</dd></div>
-  </dl>
   <h4>Étapes du projet</h4>
   <ol class="etapes">
     <li>
