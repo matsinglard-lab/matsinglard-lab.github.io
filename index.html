@@ -54,7 +54,7 @@
      ===================================================================== -->
 <section class="bande acier" id="parcours">
   <h2>Parcours</h2>
-  <p class="chapo">Ma formation d’ingénieur à Polytech Montpellier, année par année : les projets menés pendant l’année, puis le stage qui la conclut.</p>
+  <p class="chapo">Ma formation d’ingénieur à Polytech Montpellier, année après année.</p>
   <ol class="frise">
 
     <li>
@@ -168,7 +168,7 @@
     </li>
     <li>
       <div><p class="cadre">Stage de 3<sup>e</sup>&nbsp;année, Bosch Rodez, 2025</p><h3>Intégration d’un brossage dans une cellule robotisée</h3></div>
-      <p>Un brossage ajouté dans une machine d’usinage faisait craindre des dégâts par projections. J’ai préparé son déplacement dans la machine d’ébavurage électrochimique, dans les 26&nbsp;s de temps mort d’un robot Stäubli, et réalisé le banc d’essai qui doit en fixer les paramètres.</p>
+      <p>Un brossage ajouté dans une machine d’usinage faisait craindre des dégâts par projections. J’ai préparé son déplacement dans la machine d’ébavurage électrochimique, dans les 26&nbsp;s de temps mort d’un robot Stäubli, et réalisé le banc d’essai qui en a validé les paramètres.</p>
       <a class="btn" href="#bosch" aria-label="Voir plus sur l’intégration du brossage">Voir plus</a>
     </li>
     <li>
@@ -377,35 +377,35 @@
 <article class="projet" id="bosch">
   <div class="tete"><p class="cadre">Stage technicien de 3<sup>e</sup>&nbsp;année, Bosch Rodez, juin – juillet 2025</p><h3>Intégration d’un brossage dans une cellule robotisée</h3></div>
   <div class="presentation">
-    <p>Sur des pièces appelées PCV-Housing, l’ébavurage électrochimique du 6-pans, réalisé dans une machine ECM, n’était pas assez efficace et laissait des défauts visuels. Les responsables l’ont donc remplacé par un brossage, ajouté dans la machine d’usinage Schütte qui réalisait déjà plusieurs opérations sur la pièce.</p>
-    <p>Les projections dues au brossage faisaient toutefois craindre d’endommager les pièces, les outils et la machine. Ma mission : déplacer ce brossage dans la machine ECM d’origine, sans allonger son temps de cycle.</p>
+    <p>Sur une pièce de décolletage, l’ébavurage électrochimique du 6-pans n’était pas assez efficace et générait des défauts visuels. Le service méthodes l’a donc remplacé par un brossage, ajouté dans le tour multibroche qui réalise déjà l’usinage de la pièce.</p>
+    <p>La réalisation du brossage dans l’atmosphère d’usinage présentait des risques d’endommager les pièces. Ma mission : déplacer ce brossage dans la machine d’ébavurage électrochimique d’origine, sans impacter son temps de cycle.</p>
   </div>
   <h4>Étapes du projet</h4>
   <ol class="etapes">
     <li>
       <h5>Analyse de l’existant</h5>
-      <p>Étude de la machine ECM et de ses trois robots de manutention, pour trouver où insérer le brossage sans allonger le cycle. Le premier robot, un Stäubli TX60, a un temps mort d’environ 26&nbsp;s par groupe de 4&nbsp;pièces : c’est là que le brossage peut prendre place. Ses limites : son 6<sup>e</sup>&nbsp;axe ne fait pas un tour complet, et il ne peut pas faire tourner la pièce aussi vite que la machine Schütte, à environ 2&nbsp;500&nbsp;tr/min.</p>
+      <p>Étude de la machine d’ébavurage électrochimique et de ses trois robots de manutention, pour trouver où insérer le brossage sans impacter le temps de cycle. Le premier robot, un Stäubli TX60, a un temps d’attente de 26&nbsp;s toutes les 4&nbsp;pièces : c’est là que le brossage peut prendre place. Sa limite : son 6<sup>e</sup>&nbsp;axe ne fait pas de tour complet, il faudra donc reprendre la pièce avec une unité rotative.</p>
     </li>
     <li>
       <h5>Choix du système</h5>
-      <p>Le poignet du robot est monté sur une compliance, qui lui laisse un léger jeu pour saisir les pièces sans les abîmer : tenue par le robot, la pièce ne résisterait pas à l’effort des brosses. Avec le service qui conçoit et modifie les machines du site, nous avons retenu une unité rotative, sur laquelle le robot dépose la pièce, tenue par une pince 3&nbsp;mors. Deux brosses motorisées et mobiles traitent chacune un bord du 6-pans, pour améliorer le cassé d’angle.</p>
+      <p>Le poignet du robot est monté sur une compliance, qui lui laisse un léger jeu pour saisir les pièces sans les endommager : tenue par le robot, la pièce ne résisterait pas à l’effort des brosses. Avec le service technique chargé de la réalisation des machines, nous avons retenu une unité rotative, sur laquelle le robot dépose la pièce, tenue par une pince 3&nbsp;mors. Deux brosses motorisées et mobiles traitent chacune un bord du 6-pans, pour améliorer le cassé d’angle.</p>
     </li>
     <li>
-      <h5>Préparation de l’intégration</h5>
-      <p>Étude de l’encombrement disponible dans la machine ECM pour loger l’unité rotative, sa pince et les deux ensembles moteur et brosse. Recensement des moyens nécessaires : pièces d’adaptation à fabriquer, motorisation et commande des brosses, alimentation pneumatique, programmation du robot, montage et installation.</p>
+      <h5>Étude de faisabilité et budgétaire</h5>
+      <p>Étude de l’encombrement disponible dans la machine d’ébavurage électrochimique pour loger l’unité rotative, sa pince et les deux ensembles moteur et brosse. Recensement des moyens nécessaires : pièces d’adaptation à fabriquer, motorisation et commande des brosses, alimentation pneumatique, programmation du robot, montage et installation. Étude économique pour vérifier le coût de la solution pour le service méthodes.</p>
     </li>
     <li>
-      <h5>Tests</h5>
-      <p>Réalisation d’un banc d’essai pour déterminer les paramètres du brossage : la vitesse de rotation de la brosse, la pression de la brosse sur la pièce et la vitesse de rotation de la pièce. Mise en plan SolidWorks des pièces du banc à fabriquer.</p>
+      <h5>Prototypage et tests</h5>
+      <p>Réalisation d’un banc d’essai pour s’assurer que le brossage est réalisable et apporte une qualité suffisante dans le temps imparti. Il permet de déterminer les paramètres du brossage : la vitesse de rotation de la brosse, la pression de la brosse sur la pièce et la vitesse de rotation de la pièce. Mise en plan SolidWorks des pièces du banc à fabriquer.</p>
     </li>
     <li>
       <h5>Qualité</h5>
-      <p>Analyse des résultats d’essai au regard de la qualité, pour s’assurer de respecter les exigences et réduire le taux de rebuts. Mesures de référence du cassé d’angle en salle de métrologie, sur des pièces brossées et non brossées : cette mesure dépend fortement de l’état de surface du 6-pans, ce qui demande de bien définir le critère d’acceptation.</p>
+      <p>Analyse des résultats d’essai au regard de la qualité, pour s’assurer de respecter les exigences et réduire le taux de rebuts. Mesures de référence du cassé d’angle en salle de métrologie, sur des pièces non brossées puis brossées. Les paramètres de brossage ont été validés dans le temps imparti.</p>
     </li>
   </ol>
   <div class="conclusion">
     <h4>Conclusion</h4>
-    <p>Le banc d’essai a été entièrement réalisé. À la fin de mon stage, la phase de tests était encore en cours pour déterminer la faisabilité du brossage dans la machine ECM.</p>
+    <p>Le banc d’essai a été entièrement réalisé. À la fin de mon stage, tout était validé pour l’intégration dans la machine d’ébavurage électrochimique. La phase de test a montré la nécessité d’implémenter des unités d’avance électriques pour remplacer la régulation pneumatique, car le mordant de la brosse était trop compliqué à gérer. Ce choix a été pris en compte dans le budget final.</p>
   </div>
   <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
 </article>
@@ -477,7 +477,7 @@
   </ol>
   <div class="conclusion">
     <h4>Conclusion</h4>
-    <p>La vidéo de 2&nbsp;min&nbsp;14&nbsp;s montre l’enchaînement complet des opérations. Elle donne un support visuel correct pour la formation, sans être fidèle à 100&nbsp;% à la machine réelle. Seul Vericut reproduirait exactement le programme, pour un coût trop élevé au regard de l’usage.</p>
+    <p>La vidéo de 2&nbsp;min&nbsp;14&nbsp;s montre l’enchaînement complet des opérations. Elle donne un support visuel correct pour la formation, sans être fidèle à 100&nbsp;% à la machine réelle. Le logiciel Fusion&nbsp;360 nous a permis d’obtenir un rendu suffisant pour la formation, à un coût abordable.</p>
   </div>
   <p class="retour"><a href="#projets">Retour à la liste des projets</a></p>
 </article>

@@ -60,26 +60,26 @@ const CONTENU = {
       visuels: [
         {
           fichier: "medias/bosch-pcv-housing.jpg",
-          titre: "La pièce : un PCV-Housing",
-          description: "Le 6-pans, au milieu de la pièce, est la zone à ébavurer. Il n’est pas réusiné : son état de surface pèse fortement sur la mesure du cassé d’angle.",
+          titre: "La pièce",
+          description: "Le 6-pans, au milieu de la pièce, est la zone à ébavurer. On mesure l’efficacité du brossage par le cassé d’angle.",
         },
         {
           fichier: "medias/bosch-robot.jpg",
           etape: 1,
           titre: "Le robot Stäubli TX60 dans la machine",
-          description: "À gauche, le robot, suspendu dans la machine : il décharge les pièces des plateaux et les oriente pour le robot suivant. À droite, son outil en bout de bras et sa pince.",
+          description: "À gauche, le robot, monté au plafond de la machine : il décharge les pièces des plateaux et les oriente pour le robot suivant. À droite, son outil en bout de bras et sa pince.",
         },
         {
           fichier: "medias/bosch-schema-brossage.jpg",
           etape: 2,
           titre: "Schéma de principe de la solution retenue",
-          description: "En haut, la pièce au centre, entre deux ensembles moteur, mandrin et brosse, chacun sur un axe de translation (flèches) pour dégager la pièce pendant sa prise par le robot. En bas, la pièce tenue par les trois doigts de la pince PZN-64, fixée par une pièce d’adaptation sur l’unité rotative.",
+          description: "En haut, la pièce au centre, entre deux ensembles moteur, mandrin et brosse, chacun sur un axe de translation (flèches) pour dégager la pièce pendant sa prise par le robot. En bas, la pièce tenue par les trois doigts de la pince Schunk PZN-64, fixée par une pièce d’adaptation sur l’unité rotative.",
         },
         {
           fichier: "medias/bosch-banc-ensemble.jpg",
           etape: 4,
           titre: "Le banc d’essai réalisé",
-          description: "À gauche, le boîtier de commande et la préparation de l’air comprimé. Au centre, le moteur et sa brosse, montés sur un axe de translation. À droite, l’unité rotative surmontée de la pince, qui tient et fait tourner la pièce.",
+          description: "À gauche, l’unité de conditionnement d’air. Au centre, le moteur et sa brosse, montés sur un axe de translation. À droite, l’unité rotative surmontée de la pince, qui tient et fait tourner la pièce.",
         },
         {
           fichier: "medias/bosch-banc-piece.jpg",
@@ -90,8 +90,8 @@ const CONTENU = {
         {
           fichier: "medias/bosch-interface-pince.png",
           etape: 4,
-          titre: "Plaque d’interface pince / unité rotative",
-          description: "Mise en plan SolidWorks d’une pièce du banc d’essai : plaque de 150 × 100 × 15 mm, quatre passages Ø11 lamés et quatre taraudages M6 pour les deux fixations. En coupe B-B, un alésage de centrage Ø12 (+0,01/0) et un lamage Ø18.",
+          titre: "Pièce de liaison pince / unité rotative",
+          description: "Mise en plan de la pièce de liaison entre la pince et l’unité rotative : plaque de 150 × 100 × 15 mm, quatre passages Ø11 lamés et quatre taraudages M6 pour les deux fixations. En coupe B-B, un alésage de centrage Ø12 (+0,01/0) et un lamage Ø18.",
         },
       ],
       liens: [],
